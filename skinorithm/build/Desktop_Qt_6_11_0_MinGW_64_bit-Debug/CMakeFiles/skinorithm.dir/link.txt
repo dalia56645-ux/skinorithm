@@ -1,0 +1,3 @@
+C:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\skinorithm.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\skinorithm.dir/objects.a @CMakeFiles\skinorithm.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\skinorithm.dir/objects.a -Wl,--no-whole-archive -o skinorithm.exe -Wl,--out-implib,libskinorithm.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\skinorithm.dir\linkLibs.rsp
